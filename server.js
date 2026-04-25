@@ -1,6 +1,5 @@
 const express = require("express");
 const cors = require("cors");
-const fetch = require("node-fetch");
 
 const app = express();
 app.use(cors());
@@ -24,6 +23,7 @@ app.get("/route", async (req, res) => {
     res.send(text);
 
   } catch (e) {
+    console.error(e);
     res.send("node error");
   }
 });
